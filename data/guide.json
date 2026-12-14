@@ -1,4 +1,13 @@
 {
+  "translation": {
+    "credit": "都市零协会汉化组（Localize Limbus Company，LLC）",
+    "copyright": "Copyright (c) 2024 to now Localize Limbus Company",
+    "source": "https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/tag/2026121201",
+    "scope": "零协会译文、译文改编及本手册有权许可的相关数据编排。游戏原作及其他第三方权利由相应权利人保留。",
+    "changes": "节选镜牢相关译文，去除样式标记，填入数值，展开术语并按强化阶段编排。",
+    "license": "CC BY-NC-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
   "tips": {
     "1101": "炸鸡对决选「鸡肉就是鸡肉喽」可同时拿鸡腿和鸡胸。探戈选「视而不见」拿酱料，「真心提醒」判定成功得脏污的针与线，「暗暗提示」有 50% 概率得锐利的针与线。",
     "1104": "剑术问题选「斩击」并通过判定，拿锈蚀的刀柄。刀刃事件中，做拔剑姿势成功得破碎的刀刃，配刀柄合「壮观」，垂在身侧成功得损坏的刀刃，配刀柄合「不动」。",

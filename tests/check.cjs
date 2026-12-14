@@ -92,5 +92,15 @@ run(async ({ p, click, shot, ev, sz, badURLs }) => {
  }
  ok.sizing=sizing;await sz(484,780);await click('tab:p');await click('see:p:1002');await click('jump:g:9403');await click('back');await click('close');eq(await p.locator('#catalog').isVisible(),true);
  await click('tab:f');await find('血雾');await click('see:g:9090');await shot('sm-blood');await click('compare:9090');await p.keyboard.press('Escape');eq(await p.locator('dialog').isVisible(),false);
+ await sz(320,720);await click('help');
+ const help=p.locator('dialog .help');
+ await help.locator('summary').click();
+ const credits=await help.innerText();
+ for(const part of ['仅适用于「西西弗之镜」赛季','由 AI（OpenAI Codex）编写','感谢零协会','都市零协会汉化组',
+    'Copyright (c) 2024 to now Localize Limbus Company','https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/tag/2026121201',
+    'CC BY-NC-SA 4.0','https://creativecommons.org/licenses/by-nc-sa/4.0/','MIT License','Copyright (c) 2026 rumia-777',
+    'THE SOFTWARE IS PROVIDED "AS IS"']) assert(credits.includes(part),part);
+ eq(await help.evaluate(el=>el.scrollWidth<=el.clientWidth+2),true);
+ await p.keyboard.press('Escape');ok.credits=true;
  ok.external=badURLs;save('results', ok);eq(sizing,[]);
 }).catch(error => { console.error(error); process.exitCode = 1; });

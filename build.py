@@ -33,6 +33,9 @@ def inject(template: str, sections: dict[str, str]) -> str:
 
 
 def validate(data: dict, images: dict) -> None:
+    credit = data['translation']
+    if credit['source'].rsplit('/', 1)[-1] != str(data['version']):
+        raise ValueError('汉化署名链接与资料版本不一致')
     gifts, packs = data['gifts'], data['packs']
     ids = {g['id'] for g in gifts}
     if not ids or len(ids) != len(gifts):
@@ -99,7 +102,11 @@ def build() -> bytes:
     if count != 1:
         raise ValueError('index.html 应有一个网页图标标签')
     css = '\n'.join(read(name) for name in ('app.css', 'lineup.css', 'ticket.css'))
-    app = inject(read('app.js'), {'/*LINEUP*/': read('lineup.js'), '/*TICKET*/': read('ticket.js')})
+    app = inject(read('app.js'), {
+        '/*LINEUP*/': read('lineup.js'),
+        '/*TICKET*/': read('ticket.js'),
+        '/*MIT*/': json.dumps(read('LICENSE')).replace('<', r'\u003c'),
+    })
     html = inject(template, {
         '/*STYLE*/': css,
         '/*DATA*/': f'const D={inline_json(data)}, photos={inline_json(images)};',

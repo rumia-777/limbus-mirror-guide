@@ -2,9 +2,17 @@
 
 # 镜牢手册 · 西西弗之镜
 
-《Limbus Company》镜像迷宫第 8 赛季中文离线图鉴。为 15 层满制约路线设计，可以边打边查卡包、饰品和合成门槛。
+《Limbus Company》镜像迷宫中文离线图鉴。为 15 层满制约路线设计，可以边打边查卡包、饰品和合成门槛。
+
+**本版仅适用于「西西弗之镜」赛季（镜像迷宫第 8 赛季，MD8）。** 换季后，卡包楼层、饰品效果、合成条件和制约规则可能变化。手册不会自动更新。
 
 [**下载 Windows 完整包**](https://github.com/rumia-777/limbus-mirror-guide/releases/latest/download/Limbus-Mirror-Guide-Windows-x64.zip) · [版本与校验值](https://github.com/rumia-777/limbus-mirror-guide/releases/latest) · [使用说明](使用说明.txt) · [素材与署名](NOTICE.md)
+
+## 制作与致谢
+
+手册的程序代码由 AI（OpenAI Codex）编写。卡包、饰品、效果与术语的中文译文采用[都市零协会汉化组（Localize Limbus Company，LLC）](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany)的[零协会汉化 2026121201 版](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/releases/tag/2026121201)。感谢零协会全体译者、校对和维护者长期为中文玩家提供汉化！
+
+手册节选、整理了译文，展开术语并按强化等级编排。译文及其改编沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)。队伍标签、合成建议和路线提示由手册另行整理。手册由玩家独立制作，与 Project Moon 和零协会均无隶属关系。
 
 ## 开始使用
 
@@ -57,4 +65,4 @@ node tests/ticket-test.cjs
 
 ## 许可
 
-原创程序代码按 [MIT](LICENSE) 发布。游戏美术、角色、应用图标、汉化与第三方组件各自保留相应权利。中文翻译及相应改编按 CC BY-NC-SA 4.0 提供。详见 [来源与许可说明](NOTICE.md)。本项目由玩家制作，供个人非商业查阅。
+[MIT 许可](LICENSE)仅适用于手册自行编写的程序代码。本手册免费提供，含零协会译文的版本限非商业用途。分享译文及其改编时请保留署名、许可链接和修改说明，改编内容按相同许可共享。游戏原作、美术、应用图标和第三方组件各自保留相应权利。详见[来源与许可说明](NOTICE.md)。
