@@ -1,0 +1,88 @@
+
+/* A shared filter for packs, gifts, and recipes. */
+.lineBtn{min-height:41px;flex:none;gap:7px;padding:0 13px;border:1px solid #756040;color:#edcd97;background:#29241d;border-radius:6px;font-size:13px;white-space:nowrap}
+.lineBtn:hover,.lineBtn.set{background:#45351e;color:#ffda98;border-color:#c19757}
+.lineBtn b{background:var(--gold);color:#26211a;min-width:18px;border-radius:50%;line-height:18px;font-size:11px}
+.lineNow,.activeTags,.lineHeading,.opts,.lineBottom .lineActions,.teamHeader,#groupNav,.teamSearch,#picked,#combine,.modeBtns,.lineBadges{display:flex;align-items:center;gap:8px}
+.lineNow{margin-top:12px;gap:9px;flex-wrap:nowrap;min-width:0;border-left:2px solid #b68d56;padding-left:9px}
+.lineNow .select{min-width:92px;height:29px;background:#1e2125;font-size:12px}
+.lineNow option:first-child{display:none}
+.lineNow select{padding-left:8px;padding-right:22px}.lineNow .select svg{right:6px}
+.activeTags,#picked{min-width:0;flex:1;overflow-x:auto;scrollbar-width:thin;gap:6px}
+.lineNow small,.lineNow button{white-space:nowrap}
+.removeTag{flex:none;border:1px solid #615036;color:#ebc990;background:#2c261f;padding:4px 8px;font-size:12px;line-height:17px;border-radius:5px}
+.removeTag.team,.chip.team,.teamTag{color:#8cdec6;background:#1b322e;border-color:#366156}
+.chip.dual,.auxTag{color:var(--hue,#acd4f4);background:#1c2c39;border-color:#314859}
+.removeTag:hover{color:var(--paper);border-color:currentColor}
+.lineInfo{padding:0 0 13px;border-bottom:1px solid var(--line);margin-bottom:15px}
+.lineBadges{flex-wrap:wrap;gap:6px}
+.lineInfo p{font-size:13px;color:#d2d4d8;margin-top:7px;line-height:1.7}
+.auxTag,.teamTag{border:1px solid #ffffff17;border-radius:4px;line-height:20px;display:inline-flex;font-size:12px;padding:0 7px}
+.auxTag{background:#111a21}
+.hitLabel{position:relative;max-width:100%;font-size:12px;letter-spacing:.1px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--gold);margin-top:3px;text-shadow:0 1px 3px #000}
+.pc:has(.hitLabel) .shade{background:linear-gradient(180deg,#0b090730,transparent 24%,#06060630 36%,#0a0b0ef2 67%,#101216 92%)}
+.pc.active:has(.hitLabel) .shade{background:linear-gradient(180deg,#0b090730,transparent 24%,#06060630 36%,#211911f2 68%,#241e16 96%)}
+.tiny.target{border-color:#dbb67b;background:#33291b}
+.pathNotice{padding:12px;border:1px solid #584631;background:#282219;color:#efd6a7;border-radius:7px;margin-top:13px;font-size:13px}
+.pathNotice small{display:block;margin-top:3px}
+.pathjump{display:block;text-align:left;line-height:1.5;font-size:13px;width:100%;padding:7px 0 1px}
+.pathjump svg{margin-left:4px}
+.lineDialog{width:min(716px,95vw);max-height:min(92dvh,880px);padding:0;overflow:hidden}
+.lineDialog[open]{display:flex;flex-direction:column}
+.lineDialog .dialogHead{flex:none;padding:13px 23px;background:#171a1e}
+.lineDialog .dialogHead h3{font-size:17px}
+.lineDialog .dialogBody{padding:0;display:flex;flex-direction:column;min-height:0}
+.lineScroll{overflow-y:auto;overscroll-behavior:contain;padding:17px 23px 15px}
+.lineHeading{justify-content:space-between;margin-bottom:12px}
+.lineHeading b{font-size:15px}
+#sourceSwitch{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.chip.caution{background:#34271f;color:#ffbb85;border:1px solid #745131}
+.lineHeading{flex-wrap:wrap}
+@media(min-width:721px){#affs{display:grid;grid-template-columns:repeat(7,1fr)}.styleOpt{justify-content:center}}
+@media(max-width:720px){.searchline:has([data-k=fx]):has([data-k=filter]) .lineBtn{flex:0 0 auto}.searchline:has([data-k=filter]) .select{font-size:12px}.searchline:has([data-k=filter]) select{padding:0 17px 0 7px}.searchline:has([data-k=filter]) .select svg{right:3px;width:12px}}
+@media(max-width:420px){.searchline:has([data-k=filter]):has([data-k=fx]) .lineBtn,.searchline:has([data-k=filter]):has([data-k=fx]) .select{flex:1 0 40%}#sourceSwitch{gap:8px}.lineHeading b{font-size:13px}}
+@media(max-width:370px){#sourceSwitch{width:100%}}
+.lineOpt{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:6px 12px;min-height:34px;border:1px solid #42454c;background:#22262b;color:#d1d3d8;line-height:1.4;border-radius:6px;white-space:normal;overflow-wrap:anywhere}
+.lineOpt:hover{color:var(--gold);border-color:#927650}
+.lineOpt.chosen{background:#49351f;color:#ffda9d;border-color:#c09251}
+.lineOpt.chosen small{color:inherit}
+.lineOpt small{font-size:11px;color:#939ca7;font-variant-numeric:tabular-nums}
+.lineOpt.miniSwitch{padding:1px 0;min-height:24px;font-size:12px;background:none;border:none;color:var(--dim)}
+.miniSwitch:not(.chosen):before{content:"";width:13px;height:13px;display:inline-block;flex:none;border:1px solid #777b85;border-radius:3px}
+.miniSwitch.chosen{color:var(--gold)}
+.miniSwitch.chosen svg{border:1px solid #b59059;background:#e7b46020;border-radius:3px;width:15px;height:15px}
+.opts{flex-wrap:wrap;gap:7px}
+.styleOpt{padding:6px 13px}
+.styleOpt i{display:inline-block;width:7px;height:7px;border-radius:2px;transform:rotate(45deg);flex:none;margin-right:2px}
+.styleOpt.chosen{font-weight:600}
+.styleOpt.chosen i{display:none}
+#quick{margin-top:12px}
+#quick>span,.teamNote,#combine small{font-size:12px;color:#a8acb4}
+.preset{font-size:12px;padding:3px 10px;min-height:27px;border-color:#3d4046;background:#1a1d21}
+#combine{margin:12px 0 17px;flex-wrap:wrap}
+.modeBtns{gap:0;flex:none;border:1px solid #3c3e42;background:#111317;border-radius:6px;padding:3px}
+.modeBtns button{border:0;font-size:12px;padding:3px 10px;min-height:26px;background:transparent;border-radius:4px}
+.modeBtns button.chosen{background:#4a3922}
+.modeBtns svg{display:none}
+.teamHeader{border-top:1px solid #3b3e43;padding-top:15px;margin-bottom:12px;justify-content:space-between;flex-wrap:wrap}
+#groupNav{gap:18px}
+#groupNav button{color:#a6aab1;font-size:14px;position:relative;padding:6px 0;font-weight:600}
+#groupNav button i{background:var(--mint);height:5px;width:5px;border-radius:50%;margin-left:-2px}
+#groupNav .chosen{color:var(--gold)}
+#groupNav .chosen:after{content:"";position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--gold)}
+.teamSearch{color:#989da6;border:1px solid #41464d;border-radius:5px;background:#101216;padding:0 10px;width:215px;max-width:100%}
+.teamSearch input{width:100%;font-size:13px;outline:none;line-height:33px;color:var(--paper);min-width:0}
+.teamSearch:focus-within{border-color:#aa8d56}
+.teamList{display:flex;flex-wrap:wrap;gap:7px;align-content:start;min-height:128px;max-height:245px;overflow:auto;scroll-padding:8px;padding:3px 2px 5px;scrollbar-gutter:stable}
+.teamOpt{font-size:13px;min-height:31px;padding:5px 10px}
+.teamOpt.chosen{color:#a4e7cf;background:#1e3832;border-color:#50957f}
+.teamNote{margin-top:8px;line-height:1.65}
+.lineBottom{border-top:1px solid #3d4146;flex:none;padding:12px 23px 15px;background:#15181b}
+#picked:not(:empty){padding:0 0 9px}
+#matSwitch{margin-left:7px}
+.lineBottom .mainbtn{min-width:132px}
+@media(max-width:1199px){.lineBtn{padding:0 10px}.searchline:has([data-k=filter]){flex-wrap:wrap}.searchline:has([data-k=filter]) .search{flex:1 0 100%}.searchline:has([data-k=filter]) .select{flex:1}}
+@media(max-width:980px){.lineBtn{min-height:36px}.lineNow{gap:6px}.lineNow .subtle{font-size:12px}}
+@media(max-width:720px){.lineBtn{font-size:12px;gap:4px;min-height:36px;flex:auto;padding:0 7px}.lineDialog .dialogHead{padding:9px 15px}.lineScroll{padding:13px 15px}.lineBottom{padding:10px 15px}.lineBottom .mainbtn{min-width:0}.lineOpt{font-size:12px;min-height:30px;padding:5px 9px}.lineOpt.miniSwitch{padding:0}.preset{min-height:25px;padding:3px 7px}.teamSearch{width:100%}.teamList{min-height:90px;max-height:none;overflow:visible;gap:6px}.teamHeader{margin-bottom:9px}.lineNow{padding-left:5px}.lineNow small{font-size:11px}.opts{gap:6px}.lineOpt svg{width:10px}.styleOpt{gap:4px}.styleOpt i{width:6px;height:6px}.lineBottom .lineActions{gap:5px}.lineBottom .mainbtn,.lineBottom .plain{padding:6px 9px}#matSwitch{margin:0 3px}.lineNow .select{min-width:86px}}
+@media(max-width:473px){.searchline:has([data-k=filter]):has([data-k=fx]) .lineBtn svg{display:none}.lineNow .select{min-width:80px;width:80px}.lineNow select{padding:0 16px 0 6px}.lineNow .select svg{right:4px}.lineBtn b{font-size:10px;line-height:14px;min-width:14px}}
+@media(max-width:389px){.searchline:has([data-k=filter]):has([data-k=fx]) .lineBtn{flex-basis:40%}.lineDialog .lineScroll,.lineDialog .lineBottom{padding:10px}.lineBottom .mainbtn,.lineBottom .plain{padding:5px 7px;font-size:12px}.lineBottom .miniSwitch{font-size:11px}#groupNav{gap:12px}.modeBtns button{padding:3px 8px}}
